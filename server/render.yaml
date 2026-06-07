@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: vibecavas-server
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: CLIENT_ORIGIN
+        value: https://your-app.vercel.app
+      - key: NODE_ENV
+        value: production
